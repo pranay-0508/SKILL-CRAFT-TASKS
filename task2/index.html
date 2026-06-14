@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pro Stopwatch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="background"></div>
+<div class="container">
+    <div class="header">
+        <h1>Stopwatch Dashboard</h1>
+        <p id="currentDate"></p>
+    </div>
+    <div class="card">
+        <div class="circle">
+            <div class="time" id="display">00:00:00.000</div>
+        </div>
+        <div class="controls">
+            <button id="startBtn" class="success">▶ Start</button>
+            <button id="pauseBtn" class="warning">⏸ Pause</button>
+            <button id="lapBtn" class="primary">🏁 Lap</button>
+            <button id="resetBtn" class="danger">↺ Reset</button>
+        </div>
+    </div>
+    <div class="stats">
+        <div class="stat-box">
+            <h3>Fastest</h3>
+            <p id="fastest">--</p>
+        </div>
+        <div class="stat-box">
+            <h3>Slowest</h3>
+            <p id="slowest">--</p>
+        </div>
+        <div class="stat-box">
+            <h3>Total Laps</h3>
+            <p id="totalLaps">0</p>
+        </div>
+    </div>
+    <div class="laps-card">
+        <h2>Lap Records</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody id="laps">
+                <tr>
+                    <td colspan="2" class="empty">
+                        No laps recorded yet
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

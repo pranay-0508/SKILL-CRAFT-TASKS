@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>QuizMaster Pro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="dashboard">
+<aside class="sidebar">
+<h2>
+🧠 QuizMaster
+<br>
+<span style="font-size:14px;color:#94A3B8;">
+Challenge Your Mind
+</span>
+</h2>
+<div class="nav-item active" data-page="quiz">Quiz</div>
+<div class="nav-item" data-page="create">Create Quiz</div>
+<div class="nav-item" data-page="leaderboard">Leaderboard</div>
+<div class="nav-item" data-page="history">History</div>
+<div class="nav-item" data-page="settings">Settings</div>
+</aside>
+
+<main class="content">
+<section id="quiz" class="page">
+<h1>Quiz Dashboard</h1>
+<div id="questionContainer"></div>
+<button id="submitQuiz" class="btn">Submit Quiz</button>
+<div id="result"></div>
+</section>
+
+<section id="create" class="page hidden">
+<h1>Create Quiz Question</h1>
+<input id="q" placeholder="Question"><br>
+<input id="a" placeholder="Option A"><br>
+<input id="b" placeholder="Option B"><br>
+<input id="c" placeholder="Option C"><br>
+<input id="d" placeholder="Option D"><br>
+<input id="correct" placeholder="Correct Answer"><br>
+<button id="saveQuestion" class="btn">Save Question</button>
+</section>
+
+<section id="leaderboard" class="page hidden">
+<h1>Leaderboard</h1>
+<ul id="leaderboardList"></ul>
+</section>
+
+<section id="history" class="page hidden">
+<h1>History</h1>
+<ul id="historyList"></ul>
+</section>
+
+<section id="settings" class="page hidden">
+<h1>Settings</h1>
+<button id="themeBtn" class="btn">Toggle Theme</button>
+</section>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

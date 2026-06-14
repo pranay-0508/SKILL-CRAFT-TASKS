@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+<title>TaskFlow Pro</title>
+<link rel="stylesheet"
+href="style.css">
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+<div class="background-blur"></div>
+<div class="container">
+<!-- Sidebar -->
+<aside class="sidebar glass">
+<div class="logo">
+<i class="fa-solid fa-layer-group"></i>
+<span>TaskFlow Pro</span>
+</div>
+<ul>
+<li class="active"
+onclick="showSection('dashboard', this)">
+<i class="fa-solid fa-chart-pie"></i>
+Dashboard
+</li>
+<li onclick="showSection('tasks', this)">
+<i class="fa-solid fa-list-check"></i>
+Tasks
+</li>
+<li onclick="showSection('analytics', this)">
+<i class="fa-solid fa-chart-line"></i>
+Analytics
+</li>
+<li onclick="showSection('settings', this)">
+<i class="fa-solid fa-gear"></i>
+Settings
+</li>
+</ul>
+</aside>
+<!-- Main Content -->
+<main class="content">
+<!-- Header -->
+<header class="topbar glass">
+<div>
+<h1>
+TaskFlow Pro
+</h1>
+<p>
+Professional Productivity Dashboard
+</p>
+</div>
+<div class="clock"
+id="clock">
+00:00:00
+</div>
+</header>
+<!-- DASHBOARD -->
+<section id="dashboard"
+class="section active-section">
+<div class="stats">
+<div class="stat-card glass">
+<h2 id="totalTasks">
+0
+</h2>
+<p>Total Tasks</p>
+</div>
+<div class="stat-card glass">
+<h2 id="completedTasks">
+0
+</h2>
+<p>Completed</p>
+</div>
+<div class="stat-card glass">
+<h2 id="pendingTasks">
+0
+</h2>
+<p>Pending</p>
+</div>
+<div class="stat-card glass">
+<h2 id="completionRate">
+0%
+</h2>
+<p>Progress</p>
+</div>
+</div>
+<div class="dashboard-grid">
+<div class="glass recent-tasks">
+<h3>
+<i class="fa-solid fa-clock"></i>
+Recent Tasks
+</h3>
+<ul id="recentTasks">
+</ul>
+</div>
+<div class="glass progress-box">
+<h3>
+<i class="fa-solid fa-chart-simple"></i>
+Productivity
+</h3>
+<div class="progress-container">
+<div
+class="progress-fill"
+id="progressFill">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TASKS -->
+<section id="tasks"
+class="section">
+<div class="glass task-form">
+<h2>Add New Task</h2>
+<div class="form-grid">
+<input
+type="text"
+id="taskInput"
+placeholder="Enter task">
+<input
+type="date"
+id="taskDate">
+<select
+id="priority">
+<option value="High">
+High Priority
+</option>
+<option value="Medium">
+Medium Priority
+</option>
+<option value="Low">
+Low Priority
+</option>
+</select>
+<button
+onclick="addTask()">
+<i class="fa-solid fa-plus"></i>
+Add Task
+</button>
+</div>
+</div>
+<div class="task-controls">
+<input
+type="text"
+id="searchInput"
+placeholder="Search Tasks...">
+<select
+id="filterSelect">
+<option value="all">
+All Tasks
+</option>
+<option value="completed">
+Completed
+</option>
+<option value="pending">
+Pending
+</option>
+</select>
+</div>
+<div
+id="taskList"
+class="task-list">
+</div>
+</section>
+<!-- ANALYTICS -->
+<section id="analytics"
+class="section">
+<div class="glass analytics-box">
+<h2>
+<i class="fa-solid fa-chart-column"></i>
+Analytics
+</h2>
+<div class="analytics-grid">
+<div class="analytics-card">
+<h3>Total Tasks</h3>
+<p id="analyticsTotal">
+0
+</p>
+</div>
+<div class="analytics-card">
+<h3>Completed</h3>
+<p id="analyticsCompleted">
+0
+</p>
+</div>
+<div class="analytics-card">
+<h3>Pending</h3>
+<p id="analyticsPending">
+0
+</p>
+</div>
+<div class="analytics-card">
+<h3>Completion Rate</h3>
+<p id="analyticsRate">
+0%
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SETTINGS -->
+<section id="settings"
+class="section">
+<div class="glass settings-box">
+<h2>
+<i class="fa-solid fa-sliders"></i>
+Settings
+</h2>
+<button
+class="danger-btn"
+onclick="clearTasks()">
+Clear All Tasks
+</button>
+<button
+class="theme-btn"
+onclick="toggleTheme()">
+Toggle Theme
+</button>
+</div>
+</section>
+</main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
